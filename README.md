@@ -22,6 +22,12 @@
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original-wordmark.svg" 
   />
   <img 
+    alt="JavaScript"
+    height="30"
+    width="40px" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+  />
+  <img 
     alt="C"
     height="30"
     width="40px" 
