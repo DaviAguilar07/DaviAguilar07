@@ -41,8 +41,8 @@
   />
   <img 
     alt="MySQL"
-    height="30"
-    width="40px" 
+    height="170"
+    width="50px" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" 
   />"
 </p>
