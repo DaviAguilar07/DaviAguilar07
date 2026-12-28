@@ -47,7 +47,6 @@
     alt="C"
     height="30"
     width="40px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
   />"
- />
 </p>
